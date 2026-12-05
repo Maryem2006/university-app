@@ -1,0 +1,53 @@
+.detail-etudiant {
+  max-width: 520px;
+  margin: 40px auto;
+  padding: 30px;
+  box-sizing: border-box;
+  text-align: center;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(45, 58, 140, 0.12);
+}
+
+.detail-etudiant h2 {
+  color: #2d3a8c;
+}
+
+.detail-etudiant p {
+  margin: 0;
+  padding: 10px 0;
+  color: #2b2d42;
+  border-bottom: 1px dashed #e5e7f2;
+}
+
+.retour-link {
+  display: block;
+  text-align: left;
+  margin-bottom: 10px;
+  color: #5b5bd6;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.retour-link:hover {
+  text-decoration: underline;
+}
+
+.detail-photo {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #5b5bd6;
+  margin: 10px 0 20px;
+}
+
+.detail-placeholder {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #e8e9ff;
+  color: #5b5bd6;
+  font-size: 54px;
+  font-weight: bold;
+}

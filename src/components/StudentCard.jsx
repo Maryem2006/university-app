@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import "./StudentCard.css";
 
 function StudentCard(props) {
@@ -13,7 +14,7 @@ function StudentCard(props) {
   }
 
   function handleContact() {
-    window.location.href = `mailto:${props.id}?subject=Contact`;
+    window.location.href = `mailto:${props.email}?subject=Contact`;
   }
 
   function handleModifier() {
@@ -49,9 +50,9 @@ function StudentCard(props) {
         <>
           <p><strong>Email :</strong> {props.email}</p>
           <p><strong>Téléphone :</strong> {props.telephone}</p>
-          <p><strong>id :</strong> {props.id}</p>
         </>
       )}
+
       <p><strong>Filière :</strong> {props.filiere}</p>
       <p><strong>Année d'étude :</strong> {props.anneeEtude}</p>
       <p><strong>Groupe :</strong> {props.groupe}</p>
@@ -61,6 +62,7 @@ function StudentCard(props) {
         <button className="btn" onClick={basculerCoordonnees}>
           {coordonneesVisibles ? "Masquer les coordonnées" : "Afficher les coordonnées"}
         </button>
+        <Link className="btn" to={`/etudiants/${props.id}`}>Détails</Link>
         <button className="btn" onClick={handleContact}>Contacter</button>
         <button className="btn" onClick={handleModifier}>
           {enModification ? "Enregistrer" : "Modifier"}

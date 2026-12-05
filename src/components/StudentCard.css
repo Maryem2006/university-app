@@ -122,4 +122,8 @@
 
 .btn-danger:hover {
   box-shadow: 0 8px 18px rgba(229, 72, 77, 0.45);
+a.btn {
+  display: inline-block;
+  text-decoration: none;
+}
 }
